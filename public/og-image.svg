@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="glow" cx="62%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#F0E3D0" stop-opacity="0.9" />
+      <stop offset="60%" stop-color="#E8D5BB" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#DCC5A8" stop-opacity="0.2" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#E8D5BB" />
+  <rect width="1200" height="630" fill="url(#glow)" />
+  <rect x="64" y="64" width="1072" height="502" fill="none" stroke="#C8B092" stroke-width="1.5" />
+  <rect x="760" y="135" width="290" height="360" fill="#F0E3D0" stroke="#A47A49" stroke-width="5" />
+  <rect x="772" y="147" width="266" height="336" fill="none" stroke="#382A21" stroke-opacity="0.2" stroke-width="1" />
+  <text x="120" y="275" font-family="Georgia, serif" font-size="60" fill="#382A21" font-weight="400">Renukappa&apos;s Art</text>
+  <text x="120" y="330" font-family="Arial, sans-serif" font-size="16" fill="#79695B" letter-spacing="5">ORIGINAL PAINTINGS &amp; DIGITAL EXHIBITION</text>
+  <line x1="120" y1="365" x2="210" y2="365" stroke="#A47A49" stroke-width="1.5" />
+</svg>
